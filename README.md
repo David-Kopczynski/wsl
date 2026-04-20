@@ -15,8 +15,8 @@ When copying the system to a new device it is necessary to install the base [nix
 Additionally, channels must be subscribed to manually with `sudo nix-channel --add $URL $NAME` and updated with `sudo nix-channel --update`. This setup requires the following channels:
 
 ```bash
-sudo nix-channel --add https://nixos.org/channels/nixos-25.05 nixos
-sudo nix-channel --add https://github.com/nix-community/NixOS-WSL/archive/refs/heads/release-25.05.tar.gz nixos-wsl
+sudo nix-channel --add https://nixos.org/channels/nixos-25.11 nixos
+sudo nix-channel --add https://github.com/nix-community/NixOS-WSL/archive/refs/heads/release-25.11.tar.gz nixos-wsl
 ```
 
 *When reusing old configurations, make sure to update the `stateVersion` in the default configuration to the latest version.*

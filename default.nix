@@ -2,7 +2,7 @@
 
 {
   system.name = "wsl";
-  system.stateVersion = "25.05";
+  system.stateVersion = "25.11";
 
   # Automatically install all configuration from channel and install directory
   imports = builtins.concatMap (
